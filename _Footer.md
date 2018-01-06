@@ -1,1 +1,1 @@
-Trinity is &copy; 2017 Christopher Lutz, licensed under the [Apache License 2.0](../LICENSE).
+Trinity is &copy; 2017 Christopher Lutz, licensed under the [Apache License 2.0](https://github.com/trinity-lang/trinity/blob/master/LICENSE).
