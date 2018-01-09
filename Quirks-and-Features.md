@@ -4,7 +4,24 @@
   - [Monkey-Patching in the Standard Library](#monkey-patching-in-the-standard-library)
 
 ## Monkey-Patching
-...
+Monkey-patching is the ability to modify software on a local system.  Trinity supports monkey-patching on methods and fields.  To monkey-patch either, re-declare the container class (and all of its parent modules/classes), and declare the method.  Monkey-patching can be used to either add an entirely new field or method to a class or to edit/change an existing field or method.
+
+For instance, the following code will both add a new `toCamelCase()` method to `String` and edit the existing `toUpperCase()` method.
+```
+module Trinity
+    class String
+        def toCamelCase
+            # This is an entirely new method
+            # ...
+        end
+        
+        def toUpperCase
+            # This is an override of an existing method
+            # ...
+        end
+    end
+end
+```
 
 ### Possible Uses of Monkey-Patching
 Monkey-patching is useful in several scenarios.
