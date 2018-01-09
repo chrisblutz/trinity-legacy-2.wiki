@@ -6,7 +6,7 @@
 ...
 
 ### Monkey-Patching in the Standard Library
-Monkey-patching also allows for ease-of-use features in Trinity's standard library.  For instance, if you `require 'Math'`, you gain access to `Math`'s `abs(x)` method.  However, `Math` also monkey-patches `Numeric`, which is extended by all numeric types, to have certain methods as well, including an `abs()` method.
+Monkey-patching also allows for ease-of-use features in Trinity's standard library.  For instance, if you `require 'Math'`, you gain access to `Math`'s `abs(x)` method.  However, `Math` also monkey-patches `Numeric`, which is extended by all numeric types, to have an `abs()` method as well.
 
 For instance,
 ```
