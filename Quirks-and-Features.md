@@ -11,8 +11,6 @@ Monkey-patching is useful in several scenarios.
 
 Let's say you want to access a method from any point in your library without `using` a module or calling a class name.  Monkey-patching `Kernel` will give your program this functionality:
 ```
-(SomeFile.ty)
-
 class SomeClass
     def static someMethod
         # ...
