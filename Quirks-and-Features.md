@@ -2,6 +2,7 @@
 - [Monkey-Patching](#monkey-patching)
   - [Possible Uses of Monkey-Patching](#possible-uses-of-monkey-patching)
   - [Monkey-Patching in the Standard Library](#monkey-patching-in-the-standard-library)
+- [Numeric Automation](#numeric-automation)
 
 ## Monkey-Patching
 Monkey-patching is the ability to modify software on a local system.  Trinity supports monkey-patching on methods and fields.  To monkey-patch either, re-declare the container class (and all of its parent modules/classes), and declare the method.  Monkey-patching can be used to either add an entirely new field or method to a class or to edit/change an existing field or method.
@@ -56,4 +57,26 @@ For instance,
 performs the same action as (and is arguably more legible than)
 ```
 Math.abs(-10)
+```
+
+## Numeric Automation
+Numeric types in Trinity automatically convert between each other.  If an `Int` overflows, it automatically becomes a `Long`.  If a `Long` underflows, it automatically becomes an `Int`.  If either an `Int` or a `Long` undergoes computation and becomes a floating-point value, it automatically becomes a `Float`.  If a `Float` loses its fractional component, it automatically becomes an `Int` or a `Long`.  This conversion feature allows Trinity to perform mathematical operations seamlessly, without manual conversions between types that might be found in statically-typed languages such as Java.
+
+For example, this Java code:
+```java
+int a = 10;
+double x = (double) a / 4; // => 2.5
+```
+looks like this in Trinity:
+```
+a = 10
+x = a / 4                   # => 2.5
+```
+
+Trinity's automatic conversion also reduces confusion that might be found in the manual conversions.  For example, this Java code *does not* give the same output as this Trinity code:
+```java
+double x = 10 / 4; // => 2
+```
+```
+x = 10 / 4          # => 2.5
 ```
