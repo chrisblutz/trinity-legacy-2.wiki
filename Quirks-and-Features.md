@@ -1,8 +1,17 @@
 ## Contents
+- [Embedded Expressions](#embedded-expressions)
 - [Monkey-Patching](#monkey-patching)
   - [Possible Uses of Monkey-Patching](#possible-uses-of-monkey-patching)
   - [Monkey-Patching in the Standard Library](#monkey-patching-in-the-standard-library)
 - [Numeric Automation](#numeric-automation)
+
+## Embedded Expressions
+One of the features that Trinity borrows from Ruby is `String`s with embedded expressions.  These expressions contain snippets of Trinity code surrounded by `#{ ... }` markers, and they can only be placed in unescaped (`"`) strings (placing them in escaped strings will have no effect).
+
+```
+'#{ 10 + 10 }' # => '#{ 10 + 10}' (Escaped)
+"#{ 10 + 10 }" # => '20' (Unescaped)
+```
 
 ## Monkey-Patching
 Monkey-patching is the ability to modify software on a local system.  Trinity supports monkey-patching on methods and fields.  To monkey-patch either, re-declare the container class (and all of its parent modules/classes), and declare the method.  Monkey-patching can be used to either add an entirely new field or method to a class or to edit/change an existing field or method.
