@@ -6,7 +6,7 @@
 - [Numeric Automation](#numeric-automation)
 
 ## Embedded Expressions
-One of the features that Trinity borrows from Ruby is the ability to embed expressions within `String` literals.  These expressions contain snippets of Trinity code surrounded by `#{ ... }` markers, and they can only be placed in unescaped (`"`) strings (placing them in escaped strings will have no effect).
+One of the features that Trinity borrows from Ruby is the ability to embed expressions within `String` literals.  These expressions contain snippets of Trinity code surrounded by `#{ ... }` markers, and they can only be placed in unescaped strings (placing them in escaped strings will have no effect).
 
 ```
 '#{ 10 + 10 }' # => '#{ 10 + 10}' (Escaped)
