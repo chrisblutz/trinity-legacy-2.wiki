@@ -3,8 +3,7 @@
 [[Quirks and Features]]
 
 ---
-
-**Native API**
+#### Native API
 
 [[Rules for Natively-Implemented Classes]]
 
