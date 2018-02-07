@@ -1,11 +1,7 @@
-[[Home]]
-
-[[Quirks and Features]]
-
----
-#### Native API
-
-[[Rules for Natively-Implemented Classes]]
+- [[Home]]
+- [[Quirks and Features]]
+- **[[Native API]]**
+  - [[Rules for Natively-Implemented Classes]]
 
 ...
 
