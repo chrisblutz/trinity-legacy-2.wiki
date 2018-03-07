@@ -1,4 +1,4 @@
-Trinity follows the principles of [semantic versioning](semver.org).
+Trinity follows the principles of [semantic versioning](https://semver.org/).
 
 This means that its `X.Y.Z` (or `X.Y.Z-a`) version numbers are formatted as follows:
 
